@@ -1,3 +1,2 @@
-Welcome to the Tino-IM-Client wiki!
-
+# Navigation
 * [Mockups](https://github.com/jaylevin/Tino-IM-Client/wiki/Mockups)

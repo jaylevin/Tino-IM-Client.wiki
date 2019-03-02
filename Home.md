@@ -1,2 +1,2 @@
 # Navigation
-* [Mockups](https://github.com/jaylevin/Tino-IM-Client/wiki/Mockups)
+* [Inspiration](https://github.com/jaylevin/Tino-IM-Client/wiki/Inspiration)
